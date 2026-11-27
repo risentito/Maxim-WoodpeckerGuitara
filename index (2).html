@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гитара: что это и почему на ней классно играть</title>
+  <style>
+    :root {
+      --ivory: #fffff0;
+      --paper: #fbf7e4;
+      --ink: #3b2a1a;
+      --wood: #8a4b1f;
+      --line: #d9ceae;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+    header {
+      text-align: center;
+      padding: 2.5rem 1rem 1rem;
+      border-bottom: 3px double var(--wood);
+    }
+    header h1 { margin: 0; font-size: 2.6rem; color: var(--wood); }
+    header p { margin: .5rem 0 0; font-style: italic; }
+
+    nav {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem;
+      padding: 1rem; background: var(--paper); border-bottom: 1px solid var(--line);
+    }
+    nav button {
+      font: inherit; cursor: pointer;
+      padding: .5rem 1.1rem;
+      background: var(--ivory); color: var(--ink);
+      border: 1px solid var(--wood); border-radius: 6px 6px 0 0;
+    }
+    nav button:hover { background: #f3ecc8; }
+    nav button[aria-selected="true"] { background: var(--wood); color: var(--ivory); }
+    nav button:focus-visible { outline: 3px solid #c9822f; outline-offset: 2px; }
+
+    main { max-width: 860px; margin: 0 auto; padding: 1.5rem 1rem 2rem; }
+    section[hidden] { display: none; }
+    h2 { color: var(--wood); border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+    h3 { margin-top: 1.6rem; }
+    h4 { margin-bottom: .2rem; font-style: italic; }
+    li { margin-bottom: .4rem; }
+    a { color: #7a3a10; }
+
+    figure { margin: 1.5rem auto; text-align: center; }
+    figure img {
+      max-width: 100%; max-height: 460px;
+      border: 6px solid var(--paper); outline: 1px solid var(--line);
+      border-radius: 4px;
+    }
+    figcaption { font-size: .9rem; font-style: italic; margin-top: .4rem; }
+
+    blockquote {
+      margin: 1.5rem 0; padding: .6rem 1.2rem;
+      border-left: 4px solid var(--wood); background: var(--paper);
+    }
+
+    footer {
+      text-align: center; padding: 1.2rem; font-size: .9rem;
+      border-top: 3px double var(--wood); background: var(--paper);
+    }
+    footer p { margin: .2rem 0; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Гитара</h1>
+    <p>Шесть струн, дерево и немного вашего времени</p>
+    <p>Автор: Дятлов Максим Александрович, группа ТД25-1, 2 курс</p>
+  </header>
+
+  <nav aria-label="Разделы сайта">
+    <button type="button" data-tab="about" aria-selected="true">Что такое гитара</button>
+    <button type="button" data-tab="why" aria-selected="false">Почему это классно</button>
+    <button type="button" data-tab="types" aria-selected="false">Виды гитар</button>
+  </nav>
+
+  <main>
+
+    <!-- Вкладка 1 -->
+    <section id="about">
+      <h2>Что такое гитара</h2>
+      <p>
+        <strong>Гитара</strong> — это струнный щипковый музыкальный инструмент.
+        Звук рождается, когда музыкант защипывает или перебирает струны, а корпус
+        усиливает и окрашивает этот звук. Обычно у гитары шесть струн, но бывают
+        модели на семь, двенадцать и больше.
+      </p>
+
+      <figure>
+        <img src="guitar.jpg" alt="Моя акустическая гитара с вырезом на подставке дома у окна">
+        <figcaption>Это моя гитара. Ей уже много лет</figcaption>
+      </figure>
+
+      <p>
+        На фотографии моя собственная гитара. Она служит мне уже много лет и до сих пор
+        звучит тепло и уверенно.
+      </p>
+
+      <h3>Из чего состоит гитара</h3>
+      <h4>Основные части</h4>
+      <ul>
+        <li><strong>Корпус</strong> — резонирует и делает звук громким.</li>
+        <li><strong>Гриф</strong> — длинная планка с ладами, на которой зажимают струны.</li>
+        <li><strong>Головка с колками</strong> — по ним настраивают строй.</li>
+        <li><strong>Струны</strong> — источник звука.</li>
+      </ul>
+
+      <h3>Как настраивается гитара</h3>
+      <p>Стандартный строй, от самой толстой струны к самой тонкой:</p>
+      <ol>
+        <li>Ми (E)</li>
+        <li>Ля (A)</li>
+        <li>Ре (D)</li>
+        <li>Соль (G)</li>
+        <li>Си (B)</li>
+        <li>Ми (E)</li>
+      </ol>
+      <p>
+        Подробнее об истории инструмента можно прочитать в
+        <a href="https://ru.wikipedia.org/wiki/Гитара" target="_blank" rel="noopener">статье о гитаре в Википедии</a>.
+      </p>
+    </section>
+
+    <!-- Вкладка 2 -->
+    <section id="why" hidden>
+      <h2>Почему играть на гитаре классно</h2>
+
+      <blockquote>
+        <p>Гитару можно взять с собой в поход, на дачу, в гости или на крышу, и музыка будет везде, где вы.</p>
+      </blockquote>
+
+      <h3>Причины начать играть</h3>
+      <h4>Для себя</h4>
+      <ul>
+        <li>Музыка снимает стресс и помогает отвлечься от учёбы и дел.</li>
+        <li>Первые аккорды осваиваются за пару недель.</li>
+        <li>Тренируются память, внимание и мелкая моторика.</li>
+        <li>Приятно видеть, как растёт ваш навык.</li>
+      </ul>
+
+      <h4>Для общения</h4>
+      <ul>
+        <li>Гитара объединяет людей: вокруг неё собирается компания.</li>
+        <li>Можно играть в группе, дуэте или просто петь с друзьями.</li>
+        <li>Исполнять любимые песни — отличный подарок близким.</li>
+      </ul>
+
+      <h3>С чего начать</h3>
+      <ol>
+        <li>Выберите гитару, которая вам нравится и удобна по размеру.</li>
+        <li>Настройте её с помощью тюнера.</li>
+        <li>Выучите три-четыре простых аккорда: Ам, Дм, Е, С.</li>
+        <li>Занимайтесь по 15–20 минут каждый день.</li>
+      </ol>
+    </section>
+
+    <!-- Вкладка 3 -->
+    <section id="types" hidden>
+      <h2>Виды гитар</h2>
+
+      <h3>Акустические гитары</h3>
+      <h4>Классическая</h4>
+      <p>
+        Нейлоновые струны, мягкий тёплый звук и широкий гриф. Хороша для новичков,
+        для классической и испанской музыки.
+      </p>
+
+      <h4>Вестерн</h4>
+      <p>
+        Металлические струны, большой корпус, яркий и громкий звук. Подходит для
+        аккомпанемента, фолка, рока и кантри.
+      </p>
+
+      <h4>Электроакустическая</h4>
+      <p>
+        Звучит как акустика, но имеет звукосниматель и разъём для подключения к
+        усилителю. Часто имеет вырез, облегчающий доступ к верхним ладам.
+      </p>
+
+      <h3>Электрогитары</h3>
+      <p>
+        Звук получается через звукосниматели и усилитель. Любимый инструмент рока,
+        блюза и метала.
+      </p>
+
+      <h3>Сравнение</h3>
+      <table border="1" cellpadding="8" style="border-collapse: collapse; border-color: #d9ceae; width: 100%;">
+        <thead>
+          <tr>
+            <th>Вид</th>
+            <th>Струны</th>
+            <th>Стиль</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Классическая</td>
+            <td>Нейлон</td>
+            <td>Классика, фламенко</td>
+          </tr>
+          <tr>
+            <td>Вестерн</td>
+            <td>Металл</td>
+            <td>Фолк, поп, кантри</td>
+          </tr>
+          <tr>
+            <td>Электрогитара</td>
+            <td>Металл</td>
+            <td>Рок, блюз, метал</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Работу выполнил: Дятлов Максим Александрович</p>
+    <p>Студент группы ТД25-1, 2 курс</p>
+    <p>Учебный проект по курсу «Введение и дизайн web-ресурсов», 2026</p>
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('nav button');
+    const sections = document.querySelectorAll('main > section');
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        tabs.forEach(function (t) {
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        sections.forEach(function (s) {
+          s.hidden = (s.id !== tab.dataset.tab);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
